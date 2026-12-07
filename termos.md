@@ -4,7 +4,7 @@ title: Termos de Uso do Rolezão
 
 # Termos de Uso do Rolezão
 
-Vigente a partir de 28 de novembro de 2026.
+Vigente a partir de 7 de dezembro de 2026.
 
 Estes Termos são o acordo entre você e **Sonder Studio**, responsável pelo
 app **Rolezão**. Leia com calma: eles explicam as regras de uso, como funciona
@@ -39,8 +39,8 @@ crime.**
 
 O Rolezão é um app de jogos de festa para jogar em grupo, presencialmente,
 passando o celular de mão em mão: Eu Nunca, Verdade ou Desafio, Quem É Mais
-Provável, Roleta de Desafios, Impostor, Quem Sou Eu e Passa a Bomba. Parte do
-conteúdo é grátis; o resto é liberado pelo VIP (seção 5).
+Provável, Roleta de Desafios, Impostor, Quem Sou Eu, Passa a Bomba, Nem F\*dendo!
+e Duvido! Parte do conteúdo é grátis; o resto é liberado pelo VIP (seção 5).
 
 ## 4. Uso responsável
 
