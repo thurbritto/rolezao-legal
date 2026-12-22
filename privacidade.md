@@ -4,7 +4,7 @@ title: Política de Privacidade do Rolezão
 
 # Política de Privacidade do Rolezão
 
-Vigente a partir de 7 de dezembro de 2026.
+Vigente a partir de 21 de dezembro de 2026.
 
 Esta política explica, em linguagem simples, quais dados o app **Rolezão**
 usa, para quê, com quem eles são compartilhados e como você exerce seus
@@ -16,12 +16,17 @@ direitos pela Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
   ou CPF.
 - Os nomes da roda, as configurações dos jogos e o placar **ficam só no seu
   celular**. Nós não temos acesso a eles.
+- Se você jogar **com vários celulares** (salas), o seu **apelido** e as suas
+  **jogadas** (por exemplo, a palavra que recebeu, os seus lances e o seu
+  voto) passam pelo nosso servidor só enquanto a sala existe, e são apagados
+  quando ela acaba. No Eu Nunca e no Voto secreto, ninguém recebe a sua
+  resposta: o servidor só soma o total. Não tem conta nem chat (seção 5).
 - O app **não tem anúncios, não usa ferramentas de análise (analytics) nem de
   relatório de erros** e não acessa localização, câmera, microfone, contatos,
   fotos ou arquivos.
-- O único dado que sai do aparelho é o necessário para a **assinatura VIP**
-  funcionar: ele vai para a loja (Google Play ou App Store) e para o
-  RevenueCat, o serviço que confirma se você é assinante.
+- Fora as salas, o único dado que sai do aparelho é o necessário para a
+  **assinatura VIP** funcionar: ele vai para a loja (Google Play ou App Store)
+  e para o RevenueCat, o serviço que confirma se você é assinante.
 - Não vendemos dados de ninguém.
 
 ## 1. Quem é o responsável pelos dados
@@ -50,6 +55,8 @@ Estes dados são gravados no armazenamento interno do app, no seu celular. Eles
 | Confirmação "tenho 18 anos ou mais" (só um "sim") | Não perguntar de novo toda vez que alguém escolhe o nível +18 | Apagar os dados do app |
 | Placar da noite (nome de cada jogador e números: acertos, votos recebidos, derrotas, além do horário da última partida) | Mostrar o ranking da noite na tela inicial | Botão "Zerar"; ou ele se apaga sozinho depois de 12 horas sem nenhuma partida |
 | Dados técnicos da assinatura guardados pelo RevenueCat no aparelho (o identificador anônimo e o último status do VIP) | Saber se você é VIP mesmo com internet ruim | Apagar os dados do app |
+| Seu último apelido de sala | Já vir preenchido na próxima sala | Apagar os dados do app |
+| Código e senha de acesso (token) da última sala, com a hora em que ela acaba | Voltar pro mesmo lugar se a conexão cair | Apagam sozinhos ao sair da sala; o app ignora depois que a sala acaba |
 
 Sobre os nomes da roda: eles costumam ser de outras pessoas (seus amigos).
 Ficam só no seu celular e você pode usar apelidos. Desinstalar o app ou apagar
@@ -72,7 +79,8 @@ gravado ou enviado.
 - **Vibração:** feedback ao tocar nos botões e na explosão do Passa a Bomba.
 - **Tela sempre acesa:** o app impede que a tela apague enquanto está aberto,
   para a partida não ser interrompida.
-- **Internet:** usada só pela parte de assinatura (seção 4).
+- **Internet:** usada pela parte de assinatura (seção 4) e pelas salas de
+  vários celulares (seção 5).
 
 ## 4. O que sai do aparelho: a assinatura VIP
 
@@ -103,10 +111,58 @@ Usamos esses dados **só** para processar a assinatura, liberar o VIP, restaurar
 compras e atender pedidos de suporte e reembolso. Eles não são usados para
 publicidade nem para traçar seu perfil.
 
-## 5. Com quem compartilhamos
+## 5. Salas: jogar com vários celulares
 
-Só com os serviços abaixo, para a assinatura funcionar. Cada um tem a sua
-própria política de privacidade:
+No Impostor, no Eu Nunca, no Duvido!, no Nem F\*dendo!, no Quem Sou Eu e no
+Voto secreto do Quem É Mais Provável dá para jogar com **cada um no seu
+celular**: alguém abre uma sala e os outros entram com um código de 4 letras,
+digitado ou pelo link e QR do convite. É opcional: o jogo num celular só
+continua igual e não manda nada para fora. Abrir o link do convite no
+navegador passa pelo mesmo servidor, que recebe só o código da sala (que está
+no link) e o IP, sem registro (log).
+
+Para a sala funcionar, estes dados passam pelo servidor das salas:
+
+| Dado | Quem envia | Para quê |
+| --- | --- | --- |
+| **Apelido** que você digita (2 a 16 letras) | Cada jogador | Mostrar quem está na sala |
+| **Jogadas**: a carta ou a pergunta da vez, a palavra secreta de cada um (ou o aviso de que é o impostor), a pergunta e a resposta do mestre no Nem F\*dendo!, quem já viu ou respondeu, lances, chutes, acertos, dedos, os votos do Impostor e o resultado | O celular de quem abriu a sala, e as suas jogadas, do seu celular | Jogar |
+| **Respostas secretas**: o "Já fiz" ou "Nunca" do Eu Nunca e o voto do Voto secreto | O seu celular | Contar. O servidor só soma: devolve o total e não guarda o que cada um respondeu |
+| **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abre uma sala VIP (Voto secreto) | O celular de quem abre a sala VIP | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado |
+| **Código da sala** e uma **senha de acesso** (token) criada pelo servidor | Cada jogador | Entrar e voltar para o mesmo lugar se a internet cair |
+| **Endereço IP** e horário da conexão | Automático, como em qualquer site | A conexão funcionar |
+
+**Por quanto tempo.** Tudo fica só **enquanto a sala existe** e é apagado
+quando ela acaba: quando quem abriu encerra, depois de 5 minutos sem ninguém
+conectado, 10 minutos sem quem abriu ou, no máximo, 4 horas depois de criada.
+Não guardamos histórico de salas, apelidos nem votos, e **nada disso vai para
+registro (log)**.
+
+**Quem vê o quê.** Todo mundo da sala vê os apelidos, o cronômetro e o
+resultado. A palavra secreta de cada um (e, no Nem F\*dendo!, a pergunta e a
+resposta do mestre) vai só para o celular dessa pessoa. O celular de quem
+abriu a sala roda o jogo e, por isso, recebe as jogadas de todos (no Impostor,
+também os votos, para contar). **No Eu Nunca e no Voto secreto é diferente:**
+a sua resposta e o seu voto vão direto para o servidor, que soma e devolve só
+o total ("4 de 7 já fizeram", quantos votos cada um levou). Ninguém, nem quem
+abriu a sala, recebe o que você respondeu ou em quem você votou, e isso não
+fica guardado.
+
+**Onde.** O servidor das salas roda na **Cloudflare**, Inc., que processa
+esses dados por nossa conta, em servidores **nos Estados Unidos**. O IP da
+conexão é tratado pela Cloudflare como em qualquer site que ela entrega. Para
+conferir o VIP de quem abre uma sala VIP, o servidor pergunta ao RevenueCat,
+com o identificador anônimo, se o VIP está ativo; a resposta é só "sim" ou
+"não".
+
+**Sem conta e sem chat.** As salas não pedem cadastro, e-mail nem telefone.
+Não existe chat: o único texto que você digita é o apelido. **Use um apelido,
+não o seu nome completo.** Quem abriu a sala pode tirar alguém dela.
+
+## 6. Com quem compartilhamos
+
+Só com os serviços abaixo, para a assinatura e as salas funcionarem. Cada um
+tem a sua própria política de privacidade:
 
 - **RevenueCat, Inc.** (gestão de assinaturas):
   <https://www.revenuecat.com/privacy>
@@ -114,6 +170,8 @@ própria política de privacidade:
   <https://policies.google.com/privacy>
 - **Apple** (App Store, se você usa iPhone):
   <https://www.apple.com/legal/privacy/>
+- **Cloudflare, Inc.** (servidor das salas, só se você jogar com vários
+  celulares): <https://www.cloudflare.com/privacypolicy/>
 
 Também podemos compartilhar dados se a lei ou uma ordem judicial exigir.
 
@@ -122,27 +180,31 @@ os dados em servidores fora do Brasil (por exemplo, nos Estados Unidos). Isso
 acontece com as garantias previstas no art. 33 da LGPD, como as cláusulas
 contratuais desses fornecedores.
 
-## 6. Por que podemos usar esses dados (base legal)
+## 7. Por que podemos usar esses dados (base legal)
 
 - Dados da compra e da assinatura: para **cumprir o contrato** com você, ou
   seja, entregar o VIP que você comprou (art. 7º, V, da LGPD).
+- Dados das salas (apelido, jogadas e conexão): para **executar o serviço que
+  você pediu**, ou seja, jogar a sala que você abriu ou em que entrou (art.
+  7º, V, da LGPD).
 - Registros de compra que a lei manda guardar (por exemplo, fiscais e de
   consumidor): para **cumprir obrigação legal** (art. 7º, II) e para nos
   defender em eventual processo (art. 7º, VI).
 
-## 7. Por quanto tempo guardamos
+## 8. Por quanto tempo guardamos
 
 - **Dados que ficam no aparelho:** até você apagar, desinstalar o app ou, no
   caso do placar, até 12 horas sem partidas.
+- **Dados das salas:** só enquanto a sala existe, no máximo 4 horas (seção 5).
 - **Dados da assinatura (RevenueCat e lojas):** enquanto forem necessários
   para manter a assinatura e permitir restaurar compras e, depois disso, pelo
   prazo que a lei exigir. Você pode pedir a exclusão a qualquer momento (seção
-  8); só guardamos o que a lei nos obrigar a guardar.
+  9); só guardamos o que a lei nos obrigar a guardar.
 
 Desinstalar o app **não cancela a assinatura** nem apaga o registro da compra
 na loja ou no RevenueCat. Para cancelar, veja os Termos de Uso.
 
-## 8. Seus direitos (LGPD, art. 18)
+## 9. Seus direitos (LGPD, art. 18)
 
 Você pode pedir, a qualquer momento e de graça:
 
@@ -169,7 +231,7 @@ dados de cartão. Respondemos em até 15 dias.
 Os dados que ficam só no seu aparelho nós não temos como ver nem apagar:
 você mesmo apaga, como explicado na seção 2.
 
-## 9. Idade
+## 10. Idade
 
 O Rolezão é feito **só para maiores de 18 anos**, porque os jogos envolvem
 bebida alcoólica e há conteúdo adulto. Na primeira abertura, o app pede que
@@ -180,23 +242,24 @@ mais") na primeira vez que é escolhido. Não coletamos dados de propósito de
 menores de idade. Se você souber que um menor fez uma compra no app, fale com
 a gente em thurbritto.dev@gmail.com para apagarmos os dados.
 
-## 10. Segurança
+## 11. Segurança
 
 Coletamos o mínimo possível, e é isso que mais protege você. A comunicação com
 o RevenueCat e com as lojas é feita por conexão criptografada (HTTPS), e o
-pagamento é feito só dentro da loja. Os dados no aparelho ficam no
+pagamento é feito só dentro da loja. A comunicação com o servidor das salas
+também é criptografada (HTTPS e WSS). Os dados no aparelho ficam no
 armazenamento do app, protegidos pelo próprio sistema do celular. Nenhum
 sistema é 100% seguro: se acontecer um incidente que possa trazer risco ou
 dano relevante, avisaremos você e a ANPD, como manda a lei.
 
-## 11. Mudanças nesta política
+## 12. Mudanças nesta política
 
 Podemos atualizar esta política quando o app mudar (por exemplo, se um
 recurso novo passar a usar outro dado). A data de vigência no topo sempre
 mostra a versão atual. Se a mudança for importante, avisaremos dentro do app
 ou na página da loja antes de ela valer.
 
-## 12. Contato
+## 13. Contato
 
 Sonder Studio
 E-mail: thurbritto.dev@gmail.com
