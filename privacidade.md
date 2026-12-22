@@ -4,7 +4,7 @@ title: Política de Privacidade do Rolezão
 
 # Política de Privacidade do Rolezão
 
-Vigente a partir de 21 de dezembro de 2026.
+Vigente a partir de 22 de dezembro de 2026.
 
 Esta política explica, em linguagem simples, quais dados o app **Rolezão**
 usa, para quê, com quem eles são compartilhados e como você exerce seus
@@ -128,7 +128,7 @@ Para a sala funcionar, estes dados passam pelo servidor das salas:
 | **Apelido** que você digita (2 a 16 letras) | Cada jogador | Mostrar quem está na sala |
 | **Jogadas**: a carta ou a pergunta da vez, a palavra secreta de cada um (ou o aviso de que é o impostor), a pergunta e a resposta do mestre no Nem F\*dendo!, quem já viu ou respondeu, lances, chutes, acertos, dedos, os votos do Impostor e o resultado | O celular de quem abriu a sala, e as suas jogadas, do seu celular | Jogar |
 | **Respostas secretas**: o "Já fiz" ou "Nunca" do Eu Nunca e o voto do Voto secreto | O seu celular | Contar. O servidor só soma: devolve o total e não guarda o que cada um respondeu |
-| **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abre uma sala VIP (Voto secreto) | O celular de quem abre a sala VIP | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado |
+| **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abriu a sala e só quando escolhe o Voto secreto | O celular de quem abriu a sala | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado: a sala guarda só que o VIP foi conferido |
 | **Código da sala** e uma **senha de acesso** (token) criada pelo servidor | Cada jogador | Entrar e voltar para o mesmo lugar se a internet cair |
 | **Endereço IP** e horário da conexão | Automático, como em qualquer site | A conexão funcionar |
 
@@ -150,10 +150,10 @@ fica guardado.
 
 **Onde.** O servidor das salas roda na **Cloudflare**, Inc., que processa
 esses dados por nossa conta, em servidores **nos Estados Unidos**. O IP da
-conexão é tratado pela Cloudflare como em qualquer site que ela entrega. Para
-conferir o VIP de quem abre uma sala VIP, o servidor pergunta ao RevenueCat,
-com o identificador anônimo, se o VIP está ativo; a resposta é só "sim" ou
-"não".
+conexão é tratado pela Cloudflare como em qualquer site que ela entrega.
+Quando quem abriu a sala escolhe o Voto secreto, o servidor pergunta ao
+RevenueCat, com o identificador anônimo, se o VIP dessa pessoa está ativo; a
+resposta é só "sim" ou "não".
 
 **Sem conta e sem chat.** As salas não pedem cadastro, e-mail nem telefone.
 Não existe chat: o único texto que você digita é o apelido. **Use um apelido,
