@@ -4,7 +4,7 @@ title: Termos de Uso do Rolezão
 
 # Termos de Uso do Rolezão
 
-Vigente a partir de 7 de dezembro de 2026.
+Vigente a partir de 21 de dezembro de 2026.
 
 Estes Termos são o acordo entre você e **Sonder Studio**, responsável pelo
 app **Rolezão**. Leia com calma: eles explicam as regras de uso, como funciona
@@ -41,6 +41,24 @@ O Rolezão é um app de jogos de festa para jogar em grupo, presencialmente,
 passando o celular de mão em mão: Eu Nunca, Verdade ou Desafio, Quem É Mais
 Provável, Roleta de Desafios, Impostor, Quem Sou Eu, Passa a Bomba, Nem F\*dendo!
 e Duvido! Parte do conteúdo é grátis; o resto é liberado pelo VIP (seção 5).
+
+**Salas (vários celulares).** No Impostor, no Eu Nunca, no Duvido!, no Nem
+F\*dendo!, no Quem Sou Eu e no Voto secreto do Quem É Mais Provável, também
+dá para jogar com cada um no seu celular: alguém abre uma sala e os outros
+entram com um código. Para isso, todos precisam de internet. A sala do Voto
+secreto só abre com o VIP ativo de quem a abre; quem entra joga sem VIP. Nas
+salas:
+
+- o único texto que você digita é o seu **apelido**: não use apelido
+  ofensivo, discriminatório ou que se passe por outra pessoa, e prefira não
+  usar seu nome completo;
+- **quem abriu a sala pode tirar qualquer pessoa** dela;
+- **não existe chat** nem troca de mensagens pelo app;
+- a sala acaba quando quem abriu encerra ou depois de um tempo parada (no
+  máximo 4 horas). Se a internet ou o servidor cair, a partida pode
+  acabar no meio: dá para continuar no modo de um celular só;
+- o que passa pelo servidor e por quanto tempo está na
+  [Política de Privacidade](privacidade.md), seção 5.
 
 ## 4. Uso responsável
 
@@ -143,7 +161,8 @@ O app usa bibliotecas de código aberto de terceiros, que seguem as próprias
 licenças.
 
 Os nomes que você digita na roda são seus e ficam só no seu celular (veja a
-Política de Privacidade).
+Política de Privacidade). O apelido das salas aparece para quem está na mesma
+sala e é apagado quando ela acaba.
 
 ## 7. Mudanças no app
 
@@ -160,8 +179,9 @@ Código de Defesa do Consumidor:
 - não somos responsáveis pelo que os jogadores decidem fazer durante o jogo,
   incluindo o consumo de bebida alcoólica e o cumprimento de desafios, nem
   pelas consequências disso;
-- não somos responsáveis por falhas das lojas, do RevenueCat, da internet ou
-  do seu aparelho que estejam fora do nosso controle;
+- não somos responsáveis por falhas das lojas, do RevenueCat, da Cloudflare
+  (servidor das salas), da internet ou do seu aparelho que estejam fora do
+  nosso controle;
 - o app é oferecido do jeito que está: fazemos o possível para ele funcionar
   bem, mas não garantimos que nunca terá erros ou interrupções.
 
