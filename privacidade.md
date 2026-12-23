@@ -53,9 +53,10 @@ Estes dados são gravados no armazenamento interno do app, no seu celular. Eles
 | Configuração do Passa a Bomba (duração do pavio) | Idem | Apagar os dados do app |
 | Configurações do Nem F\*dendo! (de onde vem a pergunta: do app ou do mestre; e se quem perde bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
 | Configurações do Duvido! (tempo do desafio; e se quem perde bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
+| Som ligado ou desligado | Lembrar se você desligou o som. Fica só no aparelho | O próprio interruptor de som; ou apagar os dados do app |
 | Aceite da primeira abertura ("tenho 18 anos ou mais e aceito os Termos": só um "sim", junto com a versão dos Termos aceita) | Não mostrar a tela de entrada de novo, até os Termos mudarem | Apagar os dados do app |
 | Confirmação "tenho 18 anos ou mais" (só um "sim") | Não perguntar de novo toda vez que alguém escolhe o nível +18 | Apagar os dados do app |
-| Placar da noite (nome de cada jogador e números: acertos, votos recebidos, derrotas, além do horário da última partida) | Mostrar o ranking da noite na tela inicial | Botão "Zerar"; ou ele se apaga sozinho depois de 12 horas sem nenhuma partida |
+| Placar da noite (nome de cada jogador e números: acertos, votos recebidos, derrotas e a contagem de cada jogo (por exemplo, quantas vezes a bomba explodiu com a pessoa), além do horário da última partida) | Mostrar o ranking da noite na tela inicial | Botão "Zerar"; ou ele se apaga sozinho depois de 12 horas sem nenhuma partida |
 | Dados técnicos da assinatura guardados pelo RevenueCat no aparelho (o identificador anônimo e o último status do VIP) | Saber se você é VIP mesmo com internet ruim | Apagar os dados do app |
 | Seu último apelido de sala | Já vir preenchido na próxima sala | Apagar os dados do app |
 | Código e senha de acesso (token) da última sala, com a hora em que ela acaba | Voltar pro mesmo lugar se a conexão cair | Apagam sozinhos ao sair da sala; o app ignora depois que a sala acaba |
@@ -79,6 +80,8 @@ gravado ou enviado.
   para entender quando você inclina o celular para cima ou para baixo. Dá para
   desligar e responder só com toques.
 - **Vibração:** feedback ao tocar nos botões e na explosão do Passa a Bomba.
+- **Alto-falante:** sons do jogo: botões, cartas, cronômetro e resultados. Dá
+  para desligar nas Configurações. O app não usa o microfone.
 - **Tela sempre acesa:** o app impede que a tela apague enquanto está aberto,
   para a partida não ser interrompida.
 - **Internet:** usada pela parte de assinatura (seção 4) e pelas salas de
@@ -86,8 +89,8 @@ gravado ou enviado.
 
 ## 4. O que sai do aparelho: a assinatura VIP
 
-Quando o app abre, e quando você vê os planos, assina ou toca em "Restaurar
-compras", ele fala com dois tipos de serviço:
+Quando o app abre, e quando você vê os planos, abre o Meu VIP, assina ou toca
+em "Restaurar compras", ele fala com dois tipos de serviço:
 
 **Loja (Google Play ou App Store).** A compra é feita inteiramente pela loja,
 com a sua conta Google ou Apple ID. A loja cuida do pagamento: **o Rolezão
