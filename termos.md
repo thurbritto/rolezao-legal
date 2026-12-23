@@ -65,12 +65,18 @@ passe por outra pessoa. O anfitrião pode tirar quem quiser da sala. Dá pra
 denunciar uma pessoa ou a sala dentro do app, e nossa equipe pode analisar a
 denúncia.
 
+**Fale com a gente.** Nas Configurações, você pode mandar um problema, uma
+ideia ou uma carta ruim. Não mande ofensa, ameaça nem dados de outra pessoa.
+Não dá para responder por ali: para falar de compra ou de privacidade, use o
+e-mail da seção 11.
+
 ## 4. Uso responsável
 
 O Rolezão é diversão. Para continuar sendo, combine com a roda estas regras:
 
 - **Beber é opcional.** Sempre que o jogo disser "bebe", vale trocar por água,
   refrigerante ou uma prenda. Ninguém precisa beber álcool para jogar.
+  Com o modo sem álcool ligado nas Configurações, o app pede só a prenda.
 - **Beba com moderação.** Conheça seu limite, intercale com água e coma antes.
   Pare se você ou alguém da roda passar mal.
 - **Se beber, não dirija.** Combine a volta antes: motorista que não bebe,
@@ -167,7 +173,7 @@ Você não pode copiar, vender ou redistribuir o conteúdo do app, nem tentar
 burlar o VIP ou modificar o app.
 
 O app usa bibliotecas de código aberto de terceiros, que seguem as próprias
-licenças.
+licenças. A lista fica em Configurações > Licenças de código aberto.
 
 Os nomes que você digita na roda são seus e ficam só no seu celular (veja a
 Política de Privacidade). O apelido das salas aparece para quem está na mesma
