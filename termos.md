@@ -4,7 +4,7 @@ title: Termos de Uso do Rolezão
 
 # Termos de Uso do Rolezão
 
-Vigente a partir de 21 de dezembro de 2026.
+Vigente a partir de 23 de dezembro de 2026.
 
 Estes Termos são o acordo entre você e **Sonder Studio**, responsável pelo
 app **Rolezão**. Leia com calma: eles explicam as regras de uso, como funciona
@@ -45,9 +45,9 @@ e Duvido! Parte do conteúdo é grátis; o resto é liberado pelo VIP (seção 5
 **Salas (vários celulares).** No Impostor, no Eu Nunca, no Duvido!, no Nem
 F\*dendo!, no Quem Sou Eu e no Voto secreto do Quem É Mais Provável, também
 dá para jogar com cada um no seu celular: alguém abre uma sala e os outros
-entram com um código. Para isso, todos precisam de internet. A sala do Voto
-secreto só abre com o VIP ativo de quem a abre; quem entra joga sem VIP. Nas
-salas:
+entram com um código. Para isso, todos precisam de internet. Quem abriu a
+sala escolhe e troca o jogo dentro dela. O Voto secreto só abre na sala com o
+VIP ativo de quem a abriu; quem entra joga sem VIP. Nas salas:
 
 - o único texto que você digita é o seu **apelido**: não use apelido
   ofensivo, discriminatório ou que se passe por outra pessoa, e prefira não
@@ -130,6 +130,10 @@ loja, não no app:
 Ao cancelar, você continua com o VIP até o fim do ano que já pagou; depois
 disso ele não renova. **Desinstalar o app não cancela a assinatura.**
 
+Você também chega lá pelo app: Configurações > Meu VIP. **Comprar o VIP
+Vitalício não cancela o VIP Anual:** se você tem os dois, cancele o Anual na
+loja para não ser cobrado de novo.
+
 **Reembolso.** Vale para os três planos: como o pagamento é feito pela loja,
 os pedidos de reembolso seguem a política da loja:
 
@@ -140,11 +144,11 @@ Seus direitos pelo Código de Defesa do Consumidor continuam valendo. Se tiver
 problema com a compra, fale também com a gente em thurbritto.dev@gmail.com.
 
 **Restaurar compras.** Trocou de celular ou reinstalou o app? Toque em
-"Restaurar compras" na tela de compra do VIP, usando a mesma conta Google ou
-Apple ID da compra. Volta o plano que ainda estiver valendo (o Passe da Noite
-só dentro das 24 horas). Como o app não tem login, a compra vale na loja em
-que foi feita: uma compra do Google Play não passa para um iPhone, e
-vice-versa.
+"Restaurar compras" na tela de compra do VIP ou em Configurações > Meu VIP,
+usando a mesma conta Google ou Apple ID da compra. Volta o plano que
+ainda estiver valendo (o Passe da Noite só dentro das 24 horas). Como o app não
+tem login, a compra vale na loja em que foi feita: uma compra do Google Play
+não passa para um iPhone, e vice-versa.
 
 ## 6. Conteúdo e propriedade intelectual
 
