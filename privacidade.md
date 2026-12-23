@@ -23,12 +23,13 @@ direitos pela Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
   vê a sua resposta com o seu apelido** depois que todos respondem, e você pode escolher não responder. No
   Voto secreto, ninguém recebe em quem você votou. Não tem conta nem chat
   (seção 5).
-- O app **não tem anúncios, não usa ferramentas de análise (analytics) nem de
-  relatório de erros** e não acessa localização, câmera, microfone, contatos,
-  fotos ou arquivos.
-- Fora as salas, o único dado que sai do aparelho é o necessário para a
-  **assinatura VIP** funcionar: ele vai para a loja (Google Play ou App Store)
-  e para o RevenueCat, o serviço que confirma se você é assinante.
+- O app **não tem anúncios, não usa ferramentas de análise (analytics) nem
+  manda relatório de erros sozinho** e não acessa localização, câmera,
+  microfone, contatos, fotos ou arquivos.
+- Fora as salas, só saem do aparelho o necessário para a **assinatura VIP**
+  funcionar, que vai para a loja (Google Play ou App Store) e para o
+  RevenueCat, o serviço que confirma se você é assinante; e **a mensagem que
+  você escrever no "Fale com a gente"**, se quiser mandar uma (seção 6).
 - Não vendemos dados de ninguém.
 
 ## 1. Quem é o responsável pelos dados
@@ -54,6 +55,11 @@ Estes dados são gravados no armazenamento interno do app, no seu celular. Eles
 | Configurações do Nem F\*dendo! (de onde vem a pergunta: do app ou do mestre; e se quem perde bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
 | Configurações do Duvido! (tempo do desafio; e se quem perde bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
 | Som ligado ou desligado | Lembrar se você desligou o som. Fica só no aparelho | O próprio interruptor de som; ou apagar os dados do app |
+| Vibração ligada ou desligada | Lembrar se você desligou a vibração | O próprio interruptor; ou apagar os dados do app |
+| Modo sem álcool ligado ou desligado | Lembrar a sua escolha | O próprio interruptor; ou apagar os dados do app |
+| Tela inicial em grade ou em linhas | Abrir do jeito que você deixou | O próprio botão; ou apagar os dados do app |
+| Última escolha de cada jogo (nível, tema, modo e quantidade de cartas) e qual foi o último jogo | Mostrar o "Continuar" e abrir o jogo do jeito que você deixou. O nível +18 nunca é lembrado | Apagar os dados do app |
+| Cartas que já saíram na noite | Não repetir carta | Zerar o placar; ou recomeça sozinho depois de 12 horas sem carta nova |
 | Aceite da primeira abertura ("tenho 18 anos ou mais e aceito os Termos": só um "sim", junto com a versão dos Termos aceita) | Não mostrar a tela de entrada de novo, até os Termos mudarem | Apagar os dados do app |
 | Confirmação "tenho 18 anos ou mais" (só um "sim") | Não perguntar de novo toda vez que alguém escolhe o nível +18 | Apagar os dados do app |
 | Placar da noite (nome de cada jogador e números: acertos, votos recebidos, derrotas e a contagem de cada jogo (por exemplo, quantas vezes a bomba explodiu com a pessoa), além do horário da última partida) | Mostrar o ranking da noite na tela inicial | Botão "Zerar"; ou ele se apaga sozinho depois de 12 horas sem nenhuma partida |
@@ -80,13 +86,14 @@ gravado ou enviado.
 - **Acelerômetro (sensor de movimento):** só no Quem Sou Eu, durante a rodada,
   para entender quando você inclina o celular para cima ou para baixo. Dá para
   desligar e responder só com toques.
-- **Vibração:** feedback ao tocar nos botões e na explosão do Passa a Bomba.
+- **Vibração:** feedback ao tocar nos botões, no fim do tempo e na explosão do
+  Passa a Bomba. Dá para desligar nas Configurações.
 - **Alto-falante:** sons do jogo: botões, cartas, cronômetro e resultados. Dá
   para desligar nas Configurações. O app não usa o microfone.
 - **Tela sempre acesa:** o app impede que a tela apague enquanto está aberto,
   para a partida não ser interrompida.
-- **Internet:** usada pela parte de assinatura (seção 4) e pelas salas de
-  vários celulares (seção 5).
+- **Internet:** usada pela parte de assinatura (seção 4), pelas salas de
+  vários celulares (seção 5) e pelo "Fale com a gente" (seção 6).
 
 ## 4. O que sai do aparelho: a assinatura VIP
 
@@ -190,10 +197,29 @@ Não existe chat: você só digita o apelido e, se denunciar, o detalhe da
 denúncia. **Use um apelido, não o seu nome completo.** Quem abriu a sala pode
 tirar alguém dela.
 
-## 6. Com quem compartilhamos
+## 6. Fale com a gente
 
-Só com os serviços abaixo, para a assinatura e as salas funcionarem. Cada um
-tem a sua própria política de privacidade:
+Nas Configurações, e na tela que aparece quando o app dá erro, você pode
+escrever para nós. Nada é enviado sozinho: só quando você toca em "Enviar".
+Guardamos:
+
+- o **assunto** que você escolher (problema, sugestão, carta ruim ou outro);
+- o **texto** que você escrever (até 500 letras);
+- a **versão do app** e a **data**.
+
+Não pedimos nome nem contato e não guardamos quem mandou, por isso **não dá
+para responder**. Não escreva o seu nome, telefone, e-mail nem dados de outra
+pessoa. O endereço IP é usado só na hora, para barrar excesso de envios, e não
+é gravado com a mensagem.
+
+A mensagem fica na Cloudflare, nos Estados Unidos, e é apagada em até 91
+dias; cópias de recuperação do banco podem durar mais alguns dias (7 no
+plano grátis, 30 no pago). Usamos só para consertar e melhorar o app.
+
+## 7. Com quem compartilhamos
+
+Só com os serviços abaixo, para a assinatura, as salas e o "Fale com a gente"
+funcionarem. Cada um tem a sua própria política de privacidade:
 
 - **RevenueCat, Inc.** (gestão de assinaturas):
   <https://www.revenuecat.com/privacy>
@@ -201,8 +227,8 @@ tem a sua própria política de privacidade:
   <https://policies.google.com/privacy>
 - **Apple** (App Store, se você usa iPhone):
   <https://www.apple.com/legal/privacy/>
-- **Cloudflare, Inc.** (servidor das salas, só se você jogar com vários
-  celulares): <https://www.cloudflare.com/privacypolicy/>
+- **Cloudflare, Inc.** (servidor das salas e do "Fale com a gente", só se você
+  usar um dos dois): <https://www.cloudflare.com/privacypolicy/>
 
 Também podemos compartilhar dados se a lei ou uma ordem judicial exigir.
 
@@ -211,7 +237,7 @@ os dados em servidores fora do Brasil (por exemplo, nos Estados Unidos). Isso
 acontece com as garantias previstas no art. 33 da LGPD, como as cláusulas
 contratuais desses fornecedores.
 
-## 7. Por que podemos usar esses dados (base legal)
+## 8. Por que podemos usar esses dados (base legal)
 
 - Dados da compra e da assinatura: para **cumprir o contrato** com você, ou
   seja, entregar o VIP que você comprou (art. 7º, V, da LGPD).
@@ -220,26 +246,29 @@ contratuais desses fornecedores.
   7º, V, da LGPD).
 - Denúncias: para o nosso **legítimo interesse** em manter as salas seguras
   (art. 7º, IX).
+- Mensagens do "Fale com a gente": para o nosso **legítimo interesse** em
+  consertar e melhorar o app (art. 7º, IX).
 - Registros de compra que a lei manda guardar (por exemplo, fiscais e de
   consumidor): para **cumprir obrigação legal** (art. 7º, II) e para nos
   defender em eventual processo (art. 7º, VI).
 
-## 8. Por quanto tempo guardamos
+## 9. Por quanto tempo guardamos
 
 - **Dados que ficam no aparelho:** até você apagar, desinstalar o app ou, no
   caso do placar, até 12 horas sem partidas.
 - **Dados das salas:** só enquanto a sala existe, no máximo 4 horas (seção 5).
   As denúncias, até 91 dias, como explicado na mesma seção.
   As respostas do Eu Nunca, só enquanto a carta está na tela.
+- **Mensagens do "Fale com a gente":** até 91 dias (seção 6).
 - **Dados da assinatura (RevenueCat e lojas):** enquanto forem necessários
   para manter a assinatura e permitir restaurar compras e, depois disso, pelo
   prazo que a lei exigir. Você pode pedir a exclusão a qualquer momento (seção
-  9); só guardamos o que a lei nos obrigar a guardar.
+  10); só guardamos o que a lei nos obrigar a guardar.
 
 Desinstalar o app **não cancela a assinatura** nem apaga o registro da compra
 na loja ou no RevenueCat. Para cancelar, veja os Termos de Uso.
 
-## 9. Seus direitos (LGPD, art. 18)
+## 10. Seus direitos (LGPD, art. 18)
 
 Você pode pedir, a qualquer momento e de graça:
 
@@ -263,10 +292,14 @@ pedido** que a loja mandou no recibo por e-mail (no Google Play começa com
 "GPA."; na Apple aparece como "ID do pedido"). Nunca peça nem envie senha ou
 dados de cartão. Respondemos em até 15 dias.
 
+As mensagens do "Fale com a gente" não têm nome nem contato, então não temos
+como saber quais são suas. Se você escreveu um dado pessoal nela, mande por
+e-mail o texto e o dia aproximado para a gente procurar e apagar.
+
 Os dados que ficam só no seu aparelho nós não temos como ver nem apagar:
 você mesmo apaga, como explicado na seção 2.
 
-## 10. Idade
+## 11. Idade
 
 O Rolezão é feito **só para maiores de 18 anos**, porque os jogos envolvem
 bebida alcoólica e há conteúdo adulto. Na primeira abertura, o app pede que
@@ -277,24 +310,24 @@ mais") na primeira vez que é escolhido. Não coletamos dados de propósito de
 menores de idade. Se você souber que um menor fez uma compra no app, fale com
 a gente em thurbritto.dev@gmail.com para apagarmos os dados.
 
-## 11. Segurança
+## 12. Segurança
 
 Coletamos o mínimo possível, e é isso que mais protege você. A comunicação com
 o RevenueCat e com as lojas é feita por conexão criptografada (HTTPS), e o
 pagamento é feito só dentro da loja. A comunicação com o servidor das salas
-também é criptografada (HTTPS e WSS). Os dados no aparelho ficam no
+e do "Fale com a gente" também é criptografada (HTTPS e WSS). Os dados no aparelho ficam no
 armazenamento do app, protegidos pelo próprio sistema do celular. Nenhum
 sistema é 100% seguro: se acontecer um incidente que possa trazer risco ou
 dano relevante, avisaremos você e a ANPD, como manda a lei.
 
-## 12. Mudanças nesta política
+## 13. Mudanças nesta política
 
 Podemos atualizar esta política quando o app mudar (por exemplo, se um
 recurso novo passar a usar outro dado). A data de vigência no topo sempre
 mostra a versão atual. Se a mudança for importante, avisaremos dentro do app
 ou na página da loja antes de ela valer.
 
-## 13. Contato
+## 14. Contato
 
 Sonder Studio
 E-mail: thurbritto.dev@gmail.com
