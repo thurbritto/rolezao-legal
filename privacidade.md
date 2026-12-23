@@ -19,8 +19,8 @@ direitos pela Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
 - Se você jogar **com vários celulares** (salas), o seu **apelido** e as suas
   **jogadas** (por exemplo, a palavra que recebeu, os seus lances e o seu
   voto) passam pelo nosso servidor só enquanto a sala existe, e são apagados
-  quando ela acaba. No Eu Nunca, **a sala vê a sua resposta com o seu
-  apelido** depois que todos respondem, e você pode escolher não responder. No
+  quando ela acaba, fora o que for denunciado (seção 5). No Eu Nunca, **a sala
+  vê a sua resposta com o seu apelido** depois que todos respondem, e você pode escolher não responder. No
   Voto secreto, ninguém recebe em quem você votou. Não tem conta nem chat
   (seção 5).
 - O app **não tem anúncios, não usa ferramentas de análise (analytics) nem de
@@ -60,6 +60,7 @@ Estes dados são gravados no armazenamento interno do app, no seu celular. Eles
 | Dados técnicos da assinatura guardados pelo RevenueCat no aparelho (o identificador anônimo e o último status do VIP) | Saber se você é VIP mesmo com internet ruim | Apagar os dados do app |
 | Seu último apelido de sala | Já vir preenchido na próxima sala | Apagar os dados do app |
 | Código e senha de acesso (token) da última sala, com a hora em que ela acaba | Voltar pro mesmo lugar se a conexão cair | Apagam sozinhos ao sair da sala; o app ignora depois que a sala acaba |
+| Código e senha de acesso das salas de onde tiraram você | Saber que você só volta se o anfitrião deixar | Apagar os dados do app; o app ignora depois que a sala acaba |
 
 Sobre os nomes da roda: eles costumam ser de outras pessoas (seus amigos).
 Ficam só no seu celular e você pode usar apelidos. Desinstalar o app ou apagar
@@ -136,13 +137,22 @@ Para a sala funcionar, estes dados passam pelo servidor das salas:
 | **Voto do Voto secreto**, ou o "Prefiro não responder" | O seu celular | Contar. O servidor só soma: guarda quem já votou, mas não em quem, e devolve só quantos votos cada um levou |
 | **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abriu a sala e só quando escolhe o Voto secreto | O celular de quem abriu a sala | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado: a sala guarda só que o VIP foi conferido |
 | **Código da sala** e uma **senha de acesso** (token) criada pelo servidor | Cada jogador | Entrar e voltar para o mesmo lugar se a internet cair |
-| **Endereço IP** e horário da conexão | Automático, como em qualquer site | A conexão funcionar |
+| **Denúncia** de uma pessoa ou da sala: o motivo e, se você quiser, um detalhe escrito | O seu celular, se você denunciar | Analisar a denúncia e cuidar da segurança das salas |
+| **Endereço IP** e horário da conexão | Automático, como em qualquer site | A conexão funcionar e barrar excesso de tentativas |
 
-**Por quanto tempo.** Tudo fica só **enquanto a sala existe** e é apagado
-quando ela acaba: quando quem abriu encerra, depois de 5 minutos sem ninguém
+**Por quanto tempo.** Fora as denúncias, tudo fica só **enquanto a sala existe** e
+é apagado quando ela acaba: quando quem abriu encerra, depois de 5 minutos sem ninguém
 conectado, 10 minutos sem quem abriu ou, no máximo, 4 horas depois de criada.
-Não guardamos histórico de salas, apelidos nem votos, e **nada disso vai para
-registro (log)**.
+Fora as denúncias, não guardamos histórico de salas, apelidos nem votos, e
+**nada disso vai para registro (log)**.
+
+Se você denunciar uma pessoa ou uma sala, guardamos o tipo da denúncia, o
+motivo, o detalhe que você escrever, o apelido denunciado, o jogo, o código da
+sala, a data e a versão do app. Usamos isso só pra analisar a denúncia e cuidar
+da segurança das salas. Não guardamos quem denunciou. A denúncia fica na
+Cloudflare e é apagada em até 91 dias; cópias de recuperação do banco podem
+durar mais alguns dias (7 no plano grátis, 30 no pago). O resto da sala continua
+sendo apagado quando ela acaba.
 
 **Quem vê o quê.** Todo mundo da sala vê os apelidos, o cronômetro e o
 resultado. A palavra secreta de cada um (e, no Nem F\*dendo!, a pergunta e a
@@ -176,8 +186,9 @@ RevenueCat, com o identificador anônimo, se o VIP dessa pessoa está ativo; a
 resposta é só "sim" ou "não".
 
 **Sem conta e sem chat.** As salas não pedem cadastro, e-mail nem telefone.
-Não existe chat: o único texto que você digita é o apelido. **Use um apelido,
-não o seu nome completo.** Quem abriu a sala pode tirar alguém dela.
+Não existe chat: você só digita o apelido e, se denunciar, o detalhe da
+denúncia. **Use um apelido, não o seu nome completo.** Quem abriu a sala pode
+tirar alguém dela.
 
 ## 6. Com quem compartilhamos
 
@@ -207,6 +218,8 @@ contratuais desses fornecedores.
 - Dados das salas (apelido, jogadas e conexão): para **executar o serviço que
   você pediu**, ou seja, jogar a sala que você abriu ou em que entrou (art.
   7º, V, da LGPD).
+- Denúncias: para o nosso **legítimo interesse** em manter as salas seguras
+  (art. 7º, IX).
 - Registros de compra que a lei manda guardar (por exemplo, fiscais e de
   consumidor): para **cumprir obrigação legal** (art. 7º, II) e para nos
   defender em eventual processo (art. 7º, VI).
@@ -216,6 +229,7 @@ contratuais desses fornecedores.
 - **Dados que ficam no aparelho:** até você apagar, desinstalar o app ou, no
   caso do placar, até 12 horas sem partidas.
 - **Dados das salas:** só enquanto a sala existe, no máximo 4 horas (seção 5).
+  As denúncias, até 91 dias, como explicado na mesma seção.
   As respostas do Eu Nunca, só enquanto a carta está na tela.
 - **Dados da assinatura (RevenueCat e lojas):** enquanto forem necessários
   para manter a assinatura e permitir restaurar compras e, depois disso, pelo
