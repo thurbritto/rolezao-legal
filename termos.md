@@ -49,8 +49,8 @@ entram com um código. Para isso, todos precisam de internet. Quem abriu a
 sala escolhe e troca o jogo dentro dela. O Voto secreto só abre na sala com o
 VIP ativo de quem a abriu; quem entra joga sem VIP. Nas salas:
 
-- o único texto que você digita é o seu **apelido**: não use apelido
-  ofensivo, discriminatório ou que se passe por outra pessoa, e prefira não
+- você só digita o seu **apelido** e, se denunciar, o detalhe da denúncia:
+  não use apelido ofensivo, discriminatório ou que se passe por outra pessoa, e prefira não
   usar seu nome completo;
 - **quem abriu a sala pode tirar qualquer pessoa** dela;
 - **não existe chat** nem troca de mensagens pelo app;
@@ -59,6 +59,11 @@ VIP ativo de quem a abriu; quem entra joga sem VIP. Nas salas:
   acabar no meio: dá para continuar no modo de um celular só;
 - o que passa pelo servidor e por quanto tempo está na
   [Política de Privacidade](privacidade.md), seção 5.
+
+Nas salas, não use apelido ofensivo, não ameace nem assedie ninguém e não se
+passe por outra pessoa. O anfitrião pode tirar quem quiser da sala. Dá pra
+denunciar uma pessoa ou a sala dentro do app, e nossa equipe pode analisar a
+denúncia.
 
 ## 4. Uso responsável
 
@@ -166,7 +171,8 @@ licenças.
 
 Os nomes que você digita na roda são seus e ficam só no seu celular (veja a
 Política de Privacidade). O apelido das salas aparece para quem está na mesma
-sala e é apagado quando ela acaba.
+sala e é apagado quando ela acaba, a não ser que seja denunciado (veja a
+Política de Privacidade).
 
 ## 7. Mudanças no app
 
