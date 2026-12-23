@@ -4,7 +4,7 @@ title: Política de Privacidade do Rolezão
 
 # Política de Privacidade do Rolezão
 
-Vigente a partir de 22 de dezembro de 2026.
+Vigente a partir de 23 de dezembro de 2026.
 
 Esta política explica, em linguagem simples, quais dados o app **Rolezão**
 usa, para quê, com quem eles são compartilhados e como você exerce seus
@@ -19,8 +19,10 @@ direitos pela Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
 - Se você jogar **com vários celulares** (salas), o seu **apelido** e as suas
   **jogadas** (por exemplo, a palavra que recebeu, os seus lances e o seu
   voto) passam pelo nosso servidor só enquanto a sala existe, e são apagados
-  quando ela acaba. No Eu Nunca e no Voto secreto, ninguém recebe a sua
-  resposta: o servidor só soma o total. Não tem conta nem chat (seção 5).
+  quando ela acaba. No Eu Nunca, **a sala vê a sua resposta com o seu
+  apelido** depois que todos respondem, e você pode escolher não responder. No
+  Voto secreto, ninguém recebe em quem você votou. Não tem conta nem chat
+  (seção 5).
 - O app **não tem anúncios, não usa ferramentas de análise (analytics) nem de
   relatório de erros** e não acessa localização, câmera, microfone, contatos,
   fotos ou arquivos.
@@ -127,7 +129,8 @@ Para a sala funcionar, estes dados passam pelo servidor das salas:
 | --- | --- | --- |
 | **Apelido** que você digita (2 a 16 letras) | Cada jogador | Mostrar quem está na sala |
 | **Jogadas**: a carta ou a pergunta da vez, a palavra secreta de cada um (ou o aviso de que é o impostor), a pergunta e a resposta do mestre no Nem F\*dendo!, quem já viu ou respondeu, lances, chutes, acertos, dedos, os votos do Impostor e o resultado | O celular de quem abriu a sala, e as suas jogadas, do seu celular | Jogar |
-| **Respostas secretas**: o "Já fiz" ou "Nunca" do Eu Nunca e o voto do Voto secreto | O seu celular | Contar. O servidor só soma: devolve o total e não guarda o que cada um respondeu |
+| **Respostas do Eu Nunca** (Clássico): "Já fiz", "Nunca" ou "Prefiro não responder" | O seu celular | Mostrar para a sala, com o seu apelido, quando todos responderem. Ficam no servidor só enquanto a carta está na tela, e não são gravadas com os outros dados da sala |
+| **Voto do Voto secreto**, ou o "Prefiro não responder" | O seu celular | Contar. O servidor só soma: guarda quem já votou, mas não em quem, e devolve só quantos votos cada um levou |
 | **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abriu a sala e só quando escolhe o Voto secreto | O celular de quem abriu a sala | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado: a sala guarda só que o VIP foi conferido |
 | **Código da sala** e uma **senha de acesso** (token) criada pelo servidor | Cada jogador | Entrar e voltar para o mesmo lugar se a internet cair |
 | **Endereço IP** e horário da conexão | Automático, como em qualquer site | A conexão funcionar |
@@ -142,11 +145,25 @@ registro (log)**.
 resultado. A palavra secreta de cada um (e, no Nem F\*dendo!, a pergunta e a
 resposta do mestre) vai só para o celular dessa pessoa. O celular de quem
 abriu a sala roda o jogo e, por isso, recebe as jogadas de todos (no Impostor,
-também os votos, para contar). **No Eu Nunca e no Voto secreto é diferente:**
-a sua resposta e o seu voto vão direto para o servidor, que soma e devolve só
-o total ("4 de 7 já fizeram", quantos votos cada um levou). Ninguém, nem quem
-abriu a sala, recebe o que você respondeu ou em quem você votou, e isso não
-fica guardado.
+também os votos, para contar).
+
+**No Eu Nunca (Clássico), a sua resposta aparece para a sala.** Ela vai direto
+para o servidor. Enquanto falta alguém responder, ninguém a recebe, nem quem
+abriu a sala. Quando todos respondem, os celulares da sala mostram quem disse
+"Já fiz", quem disse "Nunca" e quem escolheu "Prefiro não responder", com os
+apelidos. O app avisa isso antes de você responder. Algumas cartas falam de
+assuntos íntimos: **se não quiser contar, escolha "Prefiro não responder"**; aí
+aparece só que você preferiu não responder. As respostas são apagadas do
+servidor quando a carta muda, a partida acaba, o jogo é trocado ou a sala
+termina. Não temos como controlar o que as outras pessoas fazem com o que viram
+na tela.
+
+**No Voto secreto, ninguém recebe em quem você votou**, nem quem abriu a sala. O
+servidor soma e devolve só quantos votos cada um levou, depois que todos
+responderam, e não guarda em quem você votou. Com menos de 3 votos, nenhum
+número aparece. Você também pode escolher "Prefiro não responder", e o app não
+mostra quem escolheu isso. Em um grupo pequeno, ou quando todos votam igual, o
+próprio total pode permitir que alguém deduza um voto.
 
 **Onde.** O servidor das salas roda na **Cloudflare**, Inc., que processa
 esses dados por nossa conta, em servidores **nos Estados Unidos**. O IP da
@@ -196,6 +213,7 @@ contratuais desses fornecedores.
 - **Dados que ficam no aparelho:** até você apagar, desinstalar o app ou, no
   caso do placar, até 12 horas sem partidas.
 - **Dados das salas:** só enquanto a sala existe, no máximo 4 horas (seção 5).
+  As respostas do Eu Nunca, só enquanto a carta está na tela.
 - **Dados da assinatura (RevenueCat e lojas):** enquanto forem necessários
   para manter a assinatura e permitir restaurar compras e, depois disso, pelo
   prazo que a lei exigir. Você pode pedir a exclusão a qualquer momento (seção
