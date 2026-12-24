@@ -44,11 +44,12 @@ Duvido!, Sabe Nada! e Sem um Pio! Parte do conteúdo é grátis; o resto é libe
 pelo VIP (seção 5).
 
 **Salas (vários celulares).** No Impostor, no Eu Nunca, no Duvido!, no Nem
-F\*dendo!, no Quem Sou Eu e no Voto secreto do Quem É Mais Provável, também
-dá para jogar com cada um no seu celular: alguém abre uma sala e os outros
+F\*dendo!, no Quem Sou Eu, no Sem um Pio! e no Voto secreto do Quem É Mais
+Provável, também dá para jogar com cada um no seu celular: alguém abre uma sala e os outros
 entram com um código. Para isso, todos precisam de internet. Quem abriu a
 sala escolhe e troca o jogo dentro dela. O Voto secreto só abre na sala com o
-VIP ativo de quem a abriu; quem entra joga sem VIP. Nas salas:
+VIP ativo de quem a abriu, e os temas Filme e série e +18 do Sem um Pio! também;
+quem entra joga sem VIP. Nas salas:
 
 - você só digita o seu **apelido** e, se denunciar, o detalhe da denúncia:
   não use apelido ofensivo, discriminatório ou que se passe por outra pessoa, e prefira não
@@ -179,7 +180,8 @@ licenças. A lista fica em Configurações > Licenças de código aberto.
 Os nomes que você digita na roda são seus e ficam só no seu celular (veja a
 Política de Privacidade). O apelido das salas aparece para quem está na mesma
 sala e é apagado quando ela acaba, a não ser que seja denunciado (veja a
-Política de Privacidade).
+Política de Privacidade). No Sem um Pio!, ele também pode ficar no ranking da
+noite do celular de quem abriu a sala, por até 12 horas depois da última partida.
 
 ## 7. Mudanças no app
 
