@@ -54,7 +54,7 @@ Estes dados são gravados no armazenamento interno do app, no seu celular. Eles
 | Configuração do Passa a Bomba (duração do pavio) | Idem | Apagar os dados do app |
 | Configurações do Nem F\*dendo! (de onde vem a pergunta: do app ou do mestre; e se quem perde bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
 | Configurações do Duvido! (tempo do desafio; e se quem perde bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
-| Configurações do Sabe Nada! (quantidade de perguntas; e se quem erra bebe/paga prenda ou leva ponto) | Idem | Apagar os dados do app |
+| Configurações do Sabe Nada! (quantidade de perguntas; e se quem erra bebe/paga prenda ou se o jogo é só por pontos) | Idem | Apagar os dados do app |
 | Som ligado ou desligado | Lembrar se você desligou o som. Fica só no aparelho | O próprio interruptor de som; ou apagar os dados do app |
 | Vibração ligada ou desligada | Lembrar se você desligou a vibração | O próprio interruptor; ou apagar os dados do app |
 | Modo sem álcool ligado ou desligado | Lembrar a sua escolha | O próprio interruptor; ou apagar os dados do app |
