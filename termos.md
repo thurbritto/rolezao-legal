@@ -40,8 +40,8 @@ crime.**
 O Rolezão é um app de jogos de festa para jogar em grupo, presencialmente,
 passando o celular de mão em mão: Eu Nunca, Verdade ou Desafio, Quem É Mais
 Provável, Roleta de Desafios, Impostor, Quem Sou Eu, Passa a Bomba, Nem F\*dendo!,
-Duvido! e Sabe Nada! Parte do conteúdo é grátis; o resto é liberado pelo VIP
-(seção 5).
+Duvido!, Sabe Nada! e Sem um Pio! Parte do conteúdo é grátis; o resto é liberado
+pelo VIP (seção 5).
 
 **Salas (vários celulares).** No Impostor, no Eu Nunca, no Duvido!, no Nem
 F\*dendo!, no Quem Sou Eu e no Voto secreto do Quem É Mais Provável, também
