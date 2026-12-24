@@ -19,7 +19,8 @@ direitos pela Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
 - Se você jogar **com vários celulares** (salas), o seu **apelido** e as suas
   **jogadas** (por exemplo, a palavra que recebeu, os seus lances e o seu
   voto) passam pelo nosso servidor só enquanto a sala existe, e são apagados
-  quando ela acaba, fora o que for denunciado (seção 5). No Eu Nunca, **a sala
+  quando ela acaba, fora o que for denunciado e o ranking da noite do Sem um
+  Pio!, que fica no celular de quem abriu a sala (seção 5). No Eu Nunca, **a sala
   vê a sua resposta com o seu apelido** depois que todos respondem, e você pode escolher não responder. No
   Voto secreto, ninguém recebe em quem você votou. Não tem conta nem chat
   (seção 5).
@@ -65,7 +66,7 @@ Estes dados são gravados no armazenamento interno do app, no seu celular. Eles
 | Cartas que já saíram na noite | Não repetir carta | Zerar o placar; ou recomeça sozinho depois de 12 horas sem carta nova |
 | Aceite da primeira abertura ("tenho 18 anos ou mais e aceito os Termos": só um "sim", junto com a versão dos Termos aceita) | Não mostrar a tela de entrada de novo, até os Termos mudarem | Apagar os dados do app |
 | Confirmação "tenho 18 anos ou mais" (só um "sim") | Não perguntar de novo toda vez que alguém escolhe o nível +18 | Apagar os dados do app |
-| Placar da noite (nome de cada jogador e números: acertos, votos recebidos, derrotas e a contagem de cada jogo (por exemplo, quantas vezes a bomba explodiu com a pessoa), além do horário da última partida) | Mostrar o ranking da noite na tela inicial | Botão "Zerar"; ou ele se apaga sozinho depois de 12 horas sem nenhuma partida |
+| Placar da noite (nome de cada jogador e números: acertos, votos recebidos, derrotas e a contagem de cada jogo (por exemplo, quantas vezes a bomba explodiu com a pessoa), além do horário da última partida). No Sem um Pio! em sala, o celular de quem abriu a sala guarda também os apelidos de quem perdeu | Mostrar o ranking da noite na tela inicial | Botão "Zerar"; ou ele se apaga sozinho depois de 12 horas sem nenhuma partida |
 | Dados técnicos da assinatura guardados pelo RevenueCat no aparelho (o identificador anônimo e o último status do VIP) | Saber se você é VIP mesmo com internet ruim | Apagar os dados do app |
 | Seu último apelido de sala | Já vir preenchido na próxima sala | Apagar os dados do app |
 | Código e senha de acesso (token) da última sala, com a hora em que ela acaba | Voltar pro mesmo lugar se a conexão cair | Apagam sozinhos ao sair da sala; o app ignora depois que a sala acaba |
@@ -142,10 +143,10 @@ Para a sala funcionar, estes dados passam pelo servidor das salas:
 | Dado | Quem envia | Para quê |
 | --- | --- | --- |
 | **Apelido** que você digita (2 a 16 letras) | Cada jogador | Mostrar quem está na sala |
-| **Jogadas**: a carta ou a pergunta da vez, a palavra secreta de cada um (ou o aviso de que é o impostor), a pergunta e a resposta do mestre no Nem F\*dendo!, quem já viu ou respondeu, lances, chutes, acertos, dedos, os votos do Impostor e o resultado | O celular de quem abriu a sala, e as suas jogadas, do seu celular | Jogar |
+| **Jogadas**: a carta ou a pergunta da vez, a palavra secreta de cada um (ou o aviso de que é o impostor), a pergunta e a resposta do mestre no Nem F\*dendo!, quem já viu ou respondeu, lances, chutes, acertos, dedos, os votos do Impostor, o seu time, a palavra da mímica, quem acertou e o placar do Sem um Pio!, e o resultado | O celular de quem abriu a sala, e as suas jogadas, do seu celular | Jogar |
 | **Respostas do Eu Nunca** (Clássico): "Já fiz", "Nunca" ou "Prefiro não responder" | O seu celular | Mostrar para a sala, com o seu apelido, quando todos responderem. Ficam no servidor só enquanto a carta está na tela, e não são gravadas com os outros dados da sala |
 | **Voto do Voto secreto**, ou o "Prefiro não responder" | O seu celular | Contar. O servidor só soma: guarda quem já votou, mas não em quem, e devolve só quantos votos cada um levou |
-| **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abriu a sala e só quando escolhe o Voto secreto | O celular de quem abriu a sala | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado: a sala guarda só que o VIP foi conferido |
+| **Identificador anônimo da assinatura** (o mesmo do RevenueCat, seção 4), só de quem abriu a sala e só quando escolhe o Voto secreto ou liga um tema VIP do Sem um Pio! | O celular de quem abriu a sala | Conferir no RevenueCat se essa pessoa tem o VIP. Não fica guardado: a sala guarda só que o VIP foi conferido |
 | **Código da sala** e uma **senha de acesso** (token) criada pelo servidor | Cada jogador | Entrar e voltar para o mesmo lugar se a internet cair |
 | **Denúncia** de uma pessoa ou da sala: o motivo e, se você quiser, um detalhe escrito | O seu celular, se você denunciar | Analisar a denúncia e cuidar da segurança das salas |
 | **Endereço IP** e horário da conexão | Automático, como em qualquer site | A conexão funcionar e barrar excesso de tentativas |
@@ -170,6 +171,12 @@ resposta do mestre) vai só para o celular dessa pessoa. O celular de quem
 abriu a sala roda o jogo e, por isso, recebe as jogadas de todos (no Impostor,
 também os votos, para contar).
 
+No Sem um Pio!, quem roda a partida é o nosso servidor. Todo mundo vê os times,
+o tema e o placar. A palavra vai só para o celular de quem faz a mímica e para o
+dos times rivais, que são os juízes; quem adivinha recebe a palavra quando a vez
+acaba. No fim da partida, o celular de quem abriu a sala soma as derrotas no
+ranking da noite, com os apelidos, e isso fica só nele.
+
 **No Eu Nunca (Clássico), a sua resposta aparece para a sala.** Ela vai direto
 para o servidor. Enquanto falta alguém responder, ninguém a recebe, nem quem
 abriu a sala. Quando todos respondem, os celulares da sala mostram quem disse
@@ -191,8 +198,8 @@ próprio total pode permitir que alguém deduza um voto.
 **Onde.** O servidor das salas roda na **Cloudflare**, Inc., que processa
 esses dados por nossa conta, em servidores **nos Estados Unidos**. O IP da
 conexão é tratado pela Cloudflare como em qualquer site que ela entrega.
-Quando quem abriu a sala escolhe o Voto secreto, o servidor pergunta ao
-RevenueCat, com o identificador anônimo, se o VIP dessa pessoa está ativo; a
+Quando quem abriu a sala escolhe o Voto secreto ou liga um tema VIP do Sem um
+Pio!, o servidor pergunta ao RevenueCat, com o identificador anônimo, se o VIP dessa pessoa está ativo; a
 resposta é só "sim" ou "não".
 
 **Sem conta e sem chat.** As salas não pedem cadastro, e-mail nem telefone.
@@ -262,6 +269,7 @@ contratuais desses fornecedores.
 - **Dados das salas:** só enquanto a sala existe, no máximo 4 horas (seção 5).
   As denúncias, até 91 dias, como explicado na mesma seção.
   As respostas do Eu Nunca, só enquanto a carta está na tela.
+  O ranking da noite do Sem um Pio! segue o prazo do placar da noite (seção 2).
 - **Mensagens do "Fale com a gente":** até 91 dias (seção 6).
 - **Dados da assinatura (RevenueCat e lojas):** enquanto forem necessários
   para manter a assinatura e permitir restaurar compras e, depois disso, pelo
